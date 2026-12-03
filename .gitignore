@@ -1,4 +1,11 @@
+# Локальные сборки и результаты запуска
 /build/
 /dist/
+/results/
+/elevator-simulator-macos-arm64/
+
+# Локальные настройки и временные файлы
 .DS_Store
 CMakeUserPresets.json
+~$*
+*.swp

@@ -1,7 +1,7 @@
 #pragma once
 
 namespace elevator {
-// Начальные значения из учебной SRS; проверка ввода добавляется следующим этапом.
+// Значения по умолчанию; Simulation проверяет диапазоны из учебной SRS.
 struct Config {
     int floors = 10;
     int elevators = 2;
